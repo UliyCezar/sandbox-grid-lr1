@@ -54,6 +54,7 @@ sandbox-grid/
 ├── render.py          # отрисовка мира, чанков, игрока, HUD и экранов
 ├── requirements.txt   # зависимости
 ├── screenshots/       # скриншоты игры
+├── assets/            # ассеты объектов игры
 └── README.md          # этот файл
 ```
 
