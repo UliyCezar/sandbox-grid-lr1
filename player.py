@@ -1,4 +1,3 @@
-# player.py
 # Класс Player: позиция, инвентарь, выбранный блок.
 
 from constants import EMPTY, WOOD, STONE, BLOCK_NAMES

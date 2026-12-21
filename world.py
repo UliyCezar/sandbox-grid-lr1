@@ -1,4 +1,3 @@
-# world.py
 # Класс World: матрица мира 50x50.
 
 import random
